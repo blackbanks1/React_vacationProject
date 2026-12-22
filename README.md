@@ -6,3 +6,8 @@ student Full name : Byiringiro kefa
 Class:L5SOD B
 github username: blackbanks1
 React project Repository:https://github.com/blackbanks1/React_vacationProject/
+
+other Github Repositories:
+Machine learning Repository:https://github.com/blackbanks1/ml-learning-VacationProject
+Machine learning Notebook URL:https://colab.research.google.com/drive/1OHhomUK1xW2KMoMjFt3nYUQa2IvUBJRx#scrollTo=lrJdjQRdEWSR
+Blockchain Repository:https://github.com/blackbanks1/blockchain-learning-VacationProject
