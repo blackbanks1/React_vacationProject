@@ -39,7 +39,7 @@ export default async function subjectdetailpage({params}){
                             <h3 className="mt-1 text-lg font-semibold text-slate-900">{topic.title}</h3>
                             <p className="mt-2 text-sm text-slate-600">{topic.summary}</p>
                                                
-                        <Link href = {`practice?subject=${subject.slug}`} className="inline-block mt-6 px-4 py-2 mt-6 inline-block rounded-lg bg-blue-800 px-4 py-2 text-center text-sm font-medium text-white transition hover:bg-blue-600">
+                        <Link href = {`/practice?subject=${subject.slug}`} className="inline-block mt-6 px-4 py-2 mt-6 inline-block rounded-lg bg-blue-800 px-4 py-2 text-center text-sm font-medium text-white transition hover:bg-blue-600">
                         Practice {topic.title} Questions &rarr;
                         </Link>
                     

@@ -61,7 +61,7 @@ export const subjects = [
  export const questions = [
     {
         id:1,
-        subjectslug:"mathematics",
+        subject:"mathematics",
         difficulty:"Easy",
         question:"what is derivative of f(x) = 3x² + 5x?",
         options:["6x + 5","6x"," 9x+5 "],
@@ -70,7 +70,7 @@ export const subjects = [
     },
     {
         id:2,
-        subjectslug:"mathematics",
+        subject:"mathematics",
         difficulty:"Easy",
         question:"what is inverse of f(x) = x²?",
         options:["6x + 5","6x", "x<sup>3</sup>" ],
